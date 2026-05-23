@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CollabHub</title>
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://resource.trickle.so/sdk/trickle.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #4f46e5;
+            --primary-hover: #4338ca;
+            --secondary-color: #0f172a;
+            --bg-color: #f8fafc;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --sidebar-width: 260px;
+        }
+    }
+
+    @layer base {
+        body {
+            @apply bg-[var(--bg-color)] text-[var(--text-main)] font-sans antialiased overflow-hidden;
+        }
+    }
+
+    @layer components {
+        .btn {
+            @apply inline-flex items-center justify-center px-4 py-2 rounded-lg font-medium transition-colors duration-200 cursor-pointer;
+        }
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-white hover:bg-[var(--primary-hover)];
+        }
+        .btn-secondary {
+            @apply bg-white border border-gray-200 text-[var(--text-main)] hover:bg-gray-50;
+        }
+        .glass-card {
+            @apply bg-white border border-gray-200 shadow-sm rounded-xl;
+        }
+        .sidebar-item {
+            @apply flex items-center gap-3 px-3 py-2 rounded-lg text-[var(--text-muted)] hover:bg-gray-50 hover:text-[var(--secondary-color)] transition-colors cursor-pointer;
+        }
+        .sidebar-item.active {
+            @apply bg-indigo-50 text-[var(--primary-color)] font-medium;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script src="utils/db.js"></script>
+    <script type="text/babel" src="components/MockData.js"></script>
+    <script type="text/babel" src="components/StudentProfile.js"></script>
+    <script type="text/babel" src="components/ProfessorProfile.js"></script>
+    <script type="text/babel" src="components/AlumniProfile.js"></script>
+    <script type="text/babel" src="components/ProjectsView.js"></script>
+    <script type="text/babel" src="components/InternshipsView.js"></script>
+    <script type="text/babel" src="components/MentorsView.js"></script>
+    <script type="text/babel" src="components/MessagesView.js"></script>
+    <script type="text/babel" src="components/MentorshipView.js"></script>
+    <script type="text/babel" src="components/StudentDashboard.js"></script>
+    <script type="text/babel" src="components/ProfessorDashboard.js"></script>
+    <script type="text/babel" src="components/AlumniDashboard.js"></script>
+    <script type="text/babel" src="dashboard-app.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+[
+  {
+    "id": "int_1",
+    "role": "Frontend Developer",
+    "company": "Tech Corp",
+    "domain": "web",
+    "location": "remote",
+    "stipend": "$2000/month",
+    "poster": "Demo Alumni",
+    "description": "Build responsive landing pages and UI components for a modern web product.",
+    "skills": [
+      "React",
+      "HTML",
+      "CSS"
+    ],
+    "applications": [
+      {
+        "studentName": "chandu",
+        "studentId": "obj_1778169588833",
+        "status": "Applied",
+        "preferences": {
+          "workFromHome": "yes",
+          "startImmediately": "yes",
+          "type": "part-time",
+          "expectedStipend": "2000"
+        },
+        "appliedAt": "2026-05-07T17:34:34.760Z"
+      },
+      {
+        "studentName": "dhruthi",
+        "studentId": "obj_1779453142703",
+        "status": "Applied",
+        "preferences": {
+          "workFromHome": "yes",
+          "startImmediately": "yes",
+          "type": "full-time",
+          "expectedStipend": "2000"
+        },
+        "appliedAt": "2026-05-22T12:53:40.733Z"
+      }
+    ],
+    "updatedAt": "2026-05-22T12:53:40.740Z"
+  },
+  {
+    "id": "int_2",
+    "role": "Data Analyst Intern",
+    "company": "InsightWorks",
+    "domain": "data",
+    "location": "onsite",
+    "stipend": "$1800/month",
+    "poster": "Demo Professor",
+    "description": "Analyze sales and user metrics to generate actionable business insights.",
+    "skills": [
+      "Excel",
+      "SQL",
+      "Tableau"
+    ],
+    "applications": [
+      {
+        "studentName": "dhruthi",
+        "studentId": "obj_1779453142703",
+        "status": "Applied",
+        "preferences": {
+          "workFromHome": "no",
+          "startImmediately": "yes",
+          "type": "full-time",
+          "expectedStipend": "1800"
+        },
+        "appliedAt": "2026-05-23T02:49:24.959Z"
+      }
+    ],
+    "updatedAt": "2026-05-23T02:49:24.977Z"
+  },
+  {
+    "id": "int_3",
+    "role": "UI/UX Intern",
+    "company": "DesignHub",
+    "domain": "design",
+    "location": "remote",
+    "stipend": "$1200/month",
+    "poster": "Demo Alumni",
+    "description": "Support product design work with wireframes, prototypes, and usability testing.",
+    "skills": [
+      "Figma",
+      "Adobe XD",
+      "User Research"
+    ],
+    "applications": [
+      {
+        "studentName": "divya",
+        "studentId": "obj_1778217899861",
+        "status": "Applied",
+        "preferences": {
+          "workFromHome": "no",
+          "startImmediately": "yes",
+          "type": "part-time",
+          "expectedStipend": "1200"
+        },
+        "appliedAt": "2026-05-08T05:26:34.053Z"
+      }
+    ],
+    "updatedAt": "2026-05-08T05:26:34.059Z"
+  },
+  {
+    "id": "int_4",
+    "role": "Cloud Support Intern",
+    "company": "SkyNet",
+    "domain": "web",
+    "location": "remote",
+    "stipend": "$1400/month",
+    "poster": "Demo Alumni",
+    "description": "Assist with cloud infrastructure monitoring and automation for our platform.",
+    "skills": [
+      "AWS",
+      "Linux",
+      "Scripting"
+    ],
+    "applications": []
+  }
+]

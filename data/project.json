@@ -1,0 +1,244 @@
+[
+  {
+    "id": "proj_1",
+    "title": "AI Chatbot",
+    "description": "Build an AI-powered chatbot for customer service",
+    "skills": [
+      "Python",
+      "NLP"
+    ],
+    "teamSize": "3-5",
+    "authorName": "Demo Student",
+    "requests": [],
+    "team": [],
+    "feedbacks": [
+      {
+        "professorId": "obj_1778175085674",
+        "professorName": "narayan",
+        "rating": 4,
+        "feedback": "good",
+        "strengths": "nice backend",
+        "improvements": "better ui ",
+        "evaluatedAt": "2026-05-07T18:00:38.285Z"
+      }
+    ],
+    "updatedAt": "2026-05-07T18:00:38.293Z"
+  },
+  {
+    "title": "Travel website",
+    "description": "it makes easy to know about places and best packages",
+    "skills": [
+      "react"
+    ],
+    "teamSize": "3-4 members",
+    "authorName": "chandu",
+    "requests": [
+      {
+        "id": 1778832454244,
+        "userId": "obj_1778832156995",
+        "name": "anu",
+        "role": "student"
+      }
+    ],
+    "team": [
+      {
+        "name": "chandu",
+        "role": "student"
+      }
+    ],
+    "id": "obj_1778169850029",
+    "createdAt": "2026-05-07T16:04:10.029Z",
+    "updatedAt": "2026-05-15T08:07:34.247Z"
+  },
+  {
+    "title": "Space debris system",
+    "description": "removing and tracking debris in space",
+    "skills": [
+      "react",
+      "python",
+      "java"
+    ],
+    "teamSize": "5+ members",
+    "authorName": "bhavya",
+    "requests": [
+      {
+        "id": 1778175245508,
+        "name": "chandu",
+        "role": "student"
+      },
+      {
+        "id": 1778832921618,
+        "userId": "obj_1778832156995",
+        "name": "anu",
+        "role": "student"
+      }
+    ],
+    "team": [
+      {
+        "name": "bhavya",
+        "role": "student"
+      }
+    ],
+    "id": "obj_1778169972423",
+    "createdAt": "2026-05-07T16:06:12.423Z",
+    "updatedAt": "2026-05-15T08:15:21.622Z"
+  },
+  {
+    "title": "Smart campus system",
+    "description": "aboout campus",
+    "skills": [
+      "python"
+    ],
+    "teamSize": "1-2 members",
+    "authorName": "chandu",
+    "requests": [],
+    "team": [
+      {
+        "name": "chandu",
+        "role": "student"
+      }
+    ],
+    "id": "obj_1778176769320",
+    "createdAt": "2026-05-07T17:59:29.320Z"
+  },
+  {
+    "title": "resume builder",
+    "description": "builds resume based on profession",
+    "skills": [
+      "html",
+      "ui/ux"
+    ],
+    "teamSize": "1-2 members",
+    "authorName": "divya",
+    "requests": [],
+    "team": [
+      {
+        "name": "divya",
+        "role": "student"
+      },
+      {
+        "id": 1778218621865,
+        "userId": "obj_1778169588833",
+        "name": "chandu",
+        "role": "student"
+      }
+    ],
+    "id": "obj_1778217966980",
+    "createdAt": "2026-05-08T05:26:06.980Z",
+    "updatedAt": "2026-05-08T05:38:14.084Z"
+  },
+  {
+    "title": "temple run",
+    "description": "run around temple",
+    "skills": [
+      "python"
+    ],
+    "teamSize": "1-2 members",
+    "authorName": "chaitanya",
+    "requests": [],
+    "team": [
+      {
+        "name": "chaitanya",
+        "role": "student"
+      }
+    ],
+    "id": "obj_1778833158245",
+    "createdAt": "2026-05-15T08:19:18.245Z"
+  },
+  {
+    "title": "feed the need",
+    "description": "dont waste food",
+    "skills": [
+      "python"
+    ],
+    "teamSize": "3-4 members",
+    "authorName": "dhruthi",
+    "requests": [],
+    "team": [
+      {
+        "name": "dhruthi",
+        "role": "student"
+      }
+    ],
+    "id": "obj_1779453206721",
+    "createdAt": "2026-05-22T12:33:26.721Z"
+  },
+  {
+    "title": "medical fare",
+    "description": "information about medicines",
+    "skills": [
+      "html",
+      "uiux"
+    ],
+    "teamSize": "1-2 members",
+    "authorName": "dhruthi",
+    "requests": [],
+    "team": [
+      {
+        "name": "dhruthi",
+        "role": "student"
+      },
+      {
+        "id": 1779454590858,
+        "userId": "obj_1779454573200",
+        "name": "Raksha",
+        "role": "student"
+      }
+    ],
+    "id": "obj_1779453361820",
+    "createdAt": "2026-05-22T12:36:01.820Z",
+    "updatedAt": "2026-05-22T12:57:03.532Z"
+  },
+  {
+    "title": "music waves..",
+    "description": "waving the music",
+    "skills": [
+      "html"
+    ],
+    "teamSize": "1-2 members",
+    "authorName": "dhruthi",
+    "requests": [],
+    "team": [
+      {
+        "name": "dhruthi",
+        "role": "student"
+      }
+    ],
+    "id": "obj_1779453746003",
+    "createdAt": "2026-05-22T12:42:26.003Z"
+  },
+  {
+    "title": "student blog",
+    "description": "suggestions,carreer advive,sharing the experiences",
+    "skills": [],
+    "teamSize": "1-2 members",
+    "authorName": "dhruthi",
+    "requests": [],
+    "team": [
+      {
+        "name": "dhruthi",
+        "role": "student"
+      }
+    ],
+    "id": "obj_1779453918541",
+    "createdAt": "2026-05-22T12:45:18.541Z"
+  },
+  {
+    "title": "collaboration",
+    "description": "projects,guide",
+    "skills": [
+      "python"
+    ],
+    "teamSize": "1-2 members",
+    "authorName": "dhruthi",
+    "requests": [],
+    "team": [
+      {
+        "name": "dhruthi",
+        "role": "student"
+      }
+    ],
+    "id": "obj_1779454263445",
+    "createdAt": "2026-05-22T12:51:03.445Z"
+  }
+]

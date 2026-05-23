@@ -1,0 +1,34 @@
+[
+  {
+    "senderId": "obj_1778175085674",
+    "receiverId": "obj_1778169588833",
+    "text": "hi",
+    "timestamp": "2026-05-07T18:01:01.047Z",
+    "id": "obj_1778176861052",
+    "createdAt": "2026-05-07T18:01:01.052Z"
+  },
+  {
+    "senderId": "obj_1778217899861",
+    "receiverId": "obj_1778169588833",
+    "text": "Your request to join 'resume builder' has been accepted. Welcome to the team!",
+    "timestamp": "2026-05-08T05:38:14.088Z",
+    "id": "obj_1778218694095",
+    "createdAt": "2026-05-08T05:38:14.095Z"
+  },
+  {
+    "senderId": "obj_1779453142703",
+    "receiverId": "obj_1779454573200",
+    "text": "Your request to join 'medical fare' has been accepted. Welcome to the team!",
+    "timestamp": "2026-05-22T12:57:03.538Z",
+    "id": "obj_1779454623540",
+    "createdAt": "2026-05-22T12:57:03.540Z"
+  },
+  {
+    "senderId": "obj_1779373599791",
+    "receiverId": "obj_1779453142703",
+    "text": "hi",
+    "timestamp": "2026-05-22T12:59:44.786Z",
+    "id": "obj_1779454784787",
+    "createdAt": "2026-05-22T12:59:44.787Z"
+  }
+]

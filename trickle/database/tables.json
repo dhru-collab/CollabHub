@@ -1,0 +1,215 @@
+[
+  {
+    "name": "user",
+    "fields": [
+      {
+        "name": "email",
+        "type": "text",
+        "description": "User email address for login",
+        "options": null
+      },
+      {
+        "name": "password",
+        "type": "text",
+        "description": "User password",
+        "options": null
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "description": "Full name",
+        "options": null
+      },
+      {
+        "name": "role",
+        "type": "text",
+        "description": "User role in the system",
+        "options": [
+          "student",
+          "professor",
+          "alumni"
+        ]
+      },
+      {
+        "name": "university",
+        "type": "text",
+        "description": "University name",
+        "options": null
+      },
+      {
+        "name": "major",
+        "type": "text",
+        "description": "Major or department",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "project",
+    "fields": [
+      {
+        "name": "title",
+        "type": "text",
+        "description": "Project title",
+        "options": null
+      },
+      {
+        "name": "description",
+        "type": "text",
+        "description": "Project description",
+        "options": null
+      },
+      {
+        "name": "skills",
+        "type": "array",
+        "description": "Required skills",
+        "options": null
+      },
+      {
+        "name": "teamSize",
+        "type": "text",
+        "description": "Expected team size",
+        "options": null
+      },
+      {
+        "name": "authorName",
+        "type": "text",
+        "description": "Name of the creator",
+        "options": null
+      },
+      {
+        "name": "requests",
+        "type": "array",
+        "description": "List of pending join requests",
+        "options": null
+      },
+      {
+        "name": "team",
+        "type": "array",
+        "description": "List of accepted team members",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "internship",
+    "fields": [
+      {
+        "name": "role",
+        "type": "text",
+        "description": "Job role",
+        "options": null
+      },
+      {
+        "name": "company",
+        "type": "text",
+        "description": "Company name",
+        "options": null
+      },
+      {
+        "name": "domain",
+        "type": "text",
+        "description": "Industry domain",
+        "options": [
+          "Web Dev",
+          "Data Science",
+          "Machine Learning",
+          "UI/UX",
+          "Other"
+        ]
+      },
+      {
+        "name": "location",
+        "type": "text",
+        "description": "Job location",
+        "options": null
+      },
+      {
+        "name": "stipend",
+        "type": "text",
+        "description": "Stipend or salary",
+        "options": null
+      },
+      {
+        "name": "posterName",
+        "type": "text",
+        "description": "Name of the alumni who posted this",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "message",
+    "fields": [
+      {
+        "name": "senderId",
+        "type": "text",
+        "description": "ID of the sender",
+        "options": null
+      },
+      {
+        "name": "receiverId",
+        "type": "text",
+        "description": "ID of the receiver",
+        "options": null
+      },
+      {
+        "name": "text",
+        "type": "text",
+        "description": "Content of the message",
+        "options": null
+      },
+      {
+        "name": "timestamp",
+        "type": "datetime",
+        "description": "Time the message was sent",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "mentorship",
+    "fields": [
+      {
+        "name": "studentId",
+        "type": "text",
+        "description": "ID of the student requesting mentorship",
+        "options": null
+      },
+      {
+        "name": "studentName",
+        "type": "text",
+        "description": "Name of the student",
+        "options": null
+      },
+      {
+        "name": "professorId",
+        "type": "text",
+        "description": "ID of the professor",
+        "options": null
+      },
+      {
+        "name": "professorName",
+        "type": "text",
+        "description": "Name of the professor",
+        "options": null
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "description": "Status of the mentorship request",
+        "options": [
+          "pending",
+          "active",
+          "rejected"
+        ]
+      },
+      {
+        "name": "message",
+        "type": "text",
+        "description": "Optional message from the student",
+        "options": null
+      }
+    ]
+  }
+]
